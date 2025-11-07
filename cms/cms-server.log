@@ -1,0 +1,8 @@
+Connected to SQLite database
+Nodes table created or already exists
+CMS Server running on port 3000
+Available endpoints:
+  GET  /           - Health check
+  POST /register   - Register a new node
+  GET  /nodes      - List all registered nodes
+  POST /upload     - Upload file and distribute to nodes
